@@ -1,0 +1,31 @@
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 75px;
+}
+
+.logo {
+  font-family: 'Ruthie', system-ui, sans-serif;
+}
+
+.link {
+  color: var(--black);
+}
+.active {
+  color: white;
+}
+
+.btn {
+  color: white;
+  background-color: var(--bg-button);
+  padding: 8px 15px;
+  border-radius: 155px;
+  font-size: 14px;
+  font-weight: 400;
+}
